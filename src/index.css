@@ -1,0 +1,41 @@
+/* Estilo geral da página */
+.page {
+  text-align: center;
+  margin-top: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Card padrão */
+.card {
+  width: 250px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #e7e7e7;
+  color: #333;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+/* Card quando está ativo */
+.card.active {
+  background-color: #008cff;
+  color: white;
+  border: 2px solid #005bb5;
+}
+
+/* Botão padrão */
+button {
+  padding: 12px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #333;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #555;
+}
